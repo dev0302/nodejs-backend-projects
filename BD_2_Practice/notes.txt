@@ -1,0 +1,13 @@
+--> folder create --> copy location --> open cmd
+--> cd location --> npm init -y
+
+--> For Express --> open vs code --> open terminal --> npm i express
+
+--> For nodemon --> open terminal --> npm i nodemon --> go to package.json --> "scripts": {
+                        "start":"node index.js",
+                        "dev":"nodemon index.js"
+                        }
+
+--> For .env --> npm i dotenv
+
+--> For Mongoose --> npm i mongoose

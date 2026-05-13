@@ -1,0 +1,21 @@
+1. Firstly go to the cloudinary website and log in to the google account devmalik9953@gmail.com.
+2. In Home -> Dashboard, we can see our CLOUD_NAME.
+3. Now there only in Dashboard there's a option "Go to API Keys", from there copy API_KEY and API_SECRET.
+4. Now write code in cloudinary.js to connect to cloudinary.
+5. Now in index.js, import config and run it.
+6. Now in models... create file File.js
+7. Now in Controllers, define the logic for different uploads
+8. Define Routes
+9. Go to index.js to create middleware of fileupload.
+
+------------- so above one is local file upload ------------------
+
+const cloudinary = require("cloudinary").v2;
+
+npm i cloudinary
+
+CLOUD_NAME = deujrq6nv
+API_KEY = 528729693433425
+API_SECRET = BdbgFg8hsAv6XUgGBFXJExeeF_0
+
+https://console.cloudinary.com/app/c-bc52e20a85bde7f9c62548afc5c809/assets/media_library/homepage
